@@ -63,16 +63,18 @@ Los **profesores** responsables podrán **cargar las materias, alumnos inscripto
 - El Sistema debe **mostrar una pántalla de estadísticas** de exámen **al profesor**
 - Considere mostrar al menos **3 gráficos útiles** para tal propósito.
 
+***
+### Reglas de Negocio
+> - El Sistema debe permitir algún mecanismo para la **inscripción masiva** de alumnos a un curso.
 
-- El Sistema debe permitir algún mecanismo para la **inscripción masiva** de alumnos a un curso.
+> - El **lunes** debe poder **ver resultados de exámenes ya resueltos** como también la fecha y hora de **examenes pendientes.**
 
-- El **lunes** debe poder **ver resultados de exámenes ya resueltos** como también la fecha y hora de **examenes pendientes.**
+> - El Sistema debe agilizar el diseño de exámenes permitiendo **generar nuevos exámenes** a partir de **clonar o duplicar uno existente**.
 
-- El Sistema debe agilizar el diseño de exámenes permitiendo **generar nuevos exámenes** a partir de **clonar o duplicar uno existente**.
+> - El **mismo mecanismo** debe ser permitido para el **diseño de las preguntas**.
 
-- El **mismo mecanismo** debe ser permitido para el **diseño de las preguntas**.
+> - Toda mejora que consideren agregar será  agradecida.
 
-- Toda mejora que consideren agregar será  agradecida.
 
 
 
